@@ -1,3 +1,8 @@
+##### [Version 1.0.19](https://github.com/Codeinwp/riverbank/compare/v1.0.18...v1.0.19) (2026-11-30)
+
+- Added a Help panel to make it easier to contact support and find answers
+- Updated dependencies
+
 ##### [Version 1.0.18](https://github.com/Codeinwp/riverbank/compare/v1.0.17...v1.0.18) (2026-10-29)
 
 - Updated dependencies
