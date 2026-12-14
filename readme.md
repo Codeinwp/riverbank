@@ -16,6 +16,14 @@ Riverbank is distributed under the terms of the GNU GPLv2 or later
 
 ## Changelog ##
 
+##### [Version 1.0.20](https://github.com/Codeinwp/riverbank/compare/v1.0.19...v1.0.20) (2026-12-14)
+
+- Fixed the FSE Design Pack recommendation card not appearing after inserting patterns.
+- Updated dependencies
+
+
+
+
 ##### [Version 1.0.19](https://github.com/Codeinwp/riverbank/compare/v1.0.18...v1.0.19) (2026-11-30)
 
 - Added a Help panel to make it easier to contact support and find answers
